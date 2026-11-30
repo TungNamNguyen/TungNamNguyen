@@ -17,9 +17,9 @@
 
 <table>
   <tr>
-    <th align="left">Company<img width="260" height="1" src="./icons/spacer.svg" alt="" /></th>
-    <th align="left">Role<img width="340" height="1" src="./icons/spacer.svg" alt="" /></th>
-    <th align="left">Period<img width="220" height="1" src="./icons/spacer.svg" alt="" /></th>
+    <th align="left" width="260">Company</th>
+    <th align="left" width="340">Role</th>
+    <th align="left" width="220">Period</th>
   </tr>
   <tr>
     <td><a href="https://www.vpbank.com.vn"><b>VPBank</b></a></td>
@@ -47,12 +47,11 @@
 
 <table>
   <tr>
-    <td><b>💻&nbsp;Languages</b><img width="160" height="1" src="./icons/spacer.svg" alt="" /></td>
-    <td>
+    <td width="240"><b>💻&nbsp;Languages</b></td>
+    <td width="640">
       <img src="./icons/sql.svg" height="34" alt="SQL" />
       <a href="https://www.python.org"><img src="./icons/python.svg" height="34" alt="Python" /></a>
       <a href="https://www.gnu.org/software/bash/"><img src="./icons/bash.svg" height="34" alt="Bash" /></a>
-      <img width="360" height="1" src="./icons/spacer.svg" alt="" />
     </td>
   </tr>
   <tr>
